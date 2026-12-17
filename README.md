@@ -1,7 +1,7 @@
 <h1 align="center">Ola, son Iago 👋</h1>
 
 <p align="center">
-  🎓 Estudante de Enxeñaría Informática · Universidade de Santiago de Compostela
+  🎓 Estudante de 3º de Enxeñaría Informática · Universidade de Santiago de Compostela
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ Participante no **Impacthon 2026**, onde o noso proxecto TouchGrass quedou **2º
 
 Participante no **Hackathon ETSE USC 2026** co equipo **ClosedAI**, onde desenvolvemos [**alarmaT**](https://github.com/Carolechu65/HackatonETSE-ClosedAI) ⏰: unha app para o piso compartido na que lle propós alarmas aos teus compañeiros e eles deciden se as aceptan.
 
-Aquí atoparedes os trozos de alma que me quita a carreira, asi que espero que vos sexan algo útiles. Falo algo de min, dos meus proxectos persoais e intentarei subir tanto apuntes como prácticas da carreira.
+Aquí atoparedes os meus proxectos persoais e, en [**Fok_ETSE**](https://github.com/iagolays/Fok_ETSE), as prácticas da carreira que vou superando (ArqComp, SOII, ProgII, DeSoft…), por se vos son útiles.
 
 ---
 
