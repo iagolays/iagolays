@@ -230,19 +230,6 @@ Estes apuntes son creación propia e compártoos de forma libre baixo as seguint
 
 ---
 
-## 📊 Estatísticas
-
 <p align="center">
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iagolays&theme=tokyonight&hide_border=true&locale=es" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/0d6efd/iagolays" alt="Gráfico de contribucións de iagolays" width="100%" />
-</p>
-
----
-
-<p align="center">
-  <sub>Feito con 💙 dende Muros, Galiza (ceibe)</sub>
+  <sub>Feito con cariño dende Galiza </sub>
 </p>
