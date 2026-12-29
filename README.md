@@ -11,6 +11,9 @@
   <a href="https://github.com/iagolays">
     <img src="https://img.shields.io/badge/GitHub-iagolays-181717?style=flat-square&logo=github" />
   </a>
+  <a href="https://www.linkedin.com/in/iago-leis-fern%C3%A1ndez-a470a527a">
+    <img src="https://img.shields.io/badge/LinkedIn-Iago%20Leis-0A66C2?style=flat-square" alt="LinkedIn" />
+  </a>
   <a href="https://instagram.com/iago.leis">
     <img src="https://img.shields.io/badge/Instagram-iago.leis-E4405F?style=flat-square&logo=instagram&logoColor=white" />
   </a>
