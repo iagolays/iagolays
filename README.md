@@ -20,13 +20,13 @@
 
 ## 🧑‍💻 Sobre min
 
-Son estudante de Enxeñaría Informática na USC, son fan do software libre e de frikadas de informática en xeral. Tamen me encanta facer deporte e a música!
+Son estudante de Enxeñaría Informática na USC, son fan do software libre e de frikadas de informática en xeral. Tamen me encanta facer deporte e a música.
 
 Participante no **Impacthon 2026**, onde o noso proxecto TouchGrass quedou **2º no reto GEM** 🥈
 
 Participante no **Hackathon ETSE USC 2026** co equipo **ClosedAI**, onde desenvolvemos [**alarmaT**](https://github.com/Carolechu65/HackatonETSE-ClosedAI) ⏰: unha app para o piso compartido na que lle propós alarmas aos teus compañeiros e eles deciden se as aceptan.
 
-Aquí atoparedes os meus proxectos persoais e, en [**Fok_ETSE**](https://github.com/iagolays/Fok_ETSE), as prácticas da carreira que vou superando (ArqComp, SOII, ProgII, DeSoft…), por se vos son útiles.
+Aquí atoparedes os meus proxectos persoais e demais cousas que se me pasen pola cabeza.
 
 ---
 
@@ -64,7 +64,7 @@ Aquí atoparedes os meus proxectos persoais e, en [**Fok_ETSE**](https://github.
 
 ## 🚀 Proxectos persoais
 
-Estos proxectos non son aplicacións completamente desenvoltas!! Están en proceso e van evolucionando segundo a Universidade me/nos permite. Nos seus respectivos README.md atoparedes información sobre os participantes en cada proxecto, premios, características, intruccións, etc.
+Estos proxectos non son aplicacións completamente desenvoltas. Están en proceso e van evolucionando segundo a Universidade me/nos permite. Nos seus respectivos README.md atoparedes información sobre os participantes en cada proxecto, premios, características, intruccións, etc.
 
 | Proxecto | Descrición |
 |---------|------------|
