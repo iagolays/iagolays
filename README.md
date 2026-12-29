@@ -7,6 +7,9 @@
 </p>
 
 <p align="center">
+  <a href="https://iagolays.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-iagolays.github.io-1F474F?style=flat-square&logo=threedotjs&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="mailto:iago.leis@rai.usc.es">
     <img src="https://img.shields.io/badge/Email-iago.leis%40rai.usc.es-blue?style=flat-square&logo=gmail&logoColor=white" />
   </a>
@@ -27,7 +30,7 @@ Participante no **Hackathon ETSE USC 2026** co equipo **ClosedAI**, onde desenvo
 
 Aquí atoparedes os meus proxectos persoais e demais cousas que se me pasen pola cabeza.
 
-> 🇬🇧 **In English:** third-year Computer Engineering student at the University of Santiago de Compostela, looking for an internship in any area. I like free software and building things people can use, from a live petrol price site to a hackathon project that won 2nd prize.
+> 🇬🇧 **In English:** third-year Computer Engineering student at the University of Santiago de Compostela, looking for an internship in any area. I like free software and building things people can use, from a live petrol price site to a hackathon project that won 2nd prize. Have a look at my [interactive portfolio](https://iagolays.github.io), also in English.
 
 ---
 
